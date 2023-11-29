@@ -1,4 +1,4 @@
-All Features Related to Applause
+**All Features Related to Applause**
 
 * Posts
 
@@ -9,7 +9,7 @@ All Features Related to Applause
 * Gallery (Image Uploads & Display)
 
 
-Future Features
+**Future Features**
 
 * Supporters
 
