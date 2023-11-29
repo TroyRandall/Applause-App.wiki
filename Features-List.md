@@ -8,7 +8,8 @@ All Features Related to Applause
 
 * Gallery (Image Uploads & Display)
 
-Coming Soon
+
+Future Features
 
 * Supporters
 
